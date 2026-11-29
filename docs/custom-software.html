@@ -62,14 +62,14 @@
 <div class="toc">
 <ul>
 <li><a href="#tracking-and-logging">Tracking and logging</a></li>
-<li><a href="#software-devlopement-and-ai-agent-management-tools">Software devlopement and AI agent management tools</a></li>
 <li><a href="#composition-tools">Composition tools</a></li>
 <li><a href="#personal-espistemics-augmentation">Personal espistemics augmentation</a></li>
-<li><a href="#roam-and-anki-integrations">Roam and anki integrations</a></li>
 <li><a href="#executive-function-support">Executive function support</a></li>
 <li><a href="#feeds-and-information-filtering">Feeds and Information filtering</a></li>
+<li><a href="#roam-and-anki-integrations">Roam and anki integrations</a></li>
 <li><a href="#personal-training-and-deliberate-practice-environments">Personal training and deliberate practice environments</a></li>
 <li><a href="#automations">Automations</a></li>
+<li><a href="#software-devlopement-and-ai-agent-management-tools">Software devlopement and AI agent management tools</a></li>
 <li><a href="#other-utilities">Other utilities</a></li>
 </ul>
 </div>
@@ -81,18 +81,10 @@
 </li>
 <li><strong><a href="https://github.com/Etyre/daily-checklist-app">Daily checklist app</a></strong> - My daily habit checklist as a web app and an iPhone app that sync through a small server, replacing the quarterly Google Sheets I've used since 2015.</li>
 <li><strong><a href="https://github.com/Etyre/sleep-bandit">Sleep bandit</a></strong> - Nightly Bayesian bandit for sleep interventions (HRV/resting HR), scored against Oura</li>
-<li><a href="https://github.com/Etyre/meditation-app"><strong>Meditation timer/logger iphone app</strong></a> - A meditation timer for iPhone with a gong, overtime stopwatch, heartrate monitor integration, and session logging</li>
-<li><strong><a href="https://github.com/Etyre/exercise-tracker">Exercise tracker iphone app</a></strong> - A phone app for logging workouts, with the data mirrored to a Google Sheet as the long-term record</li>
+<li><a href="https://github.com/Etyre/meditation-app"><strong>Meditation timer/logger iphone app</strong></a> - A meditation timer for iPhone with a gong, overtime stopwatch, random probes, heartrate monitor integration, and session logging</li>
+<li><strong><a href="https://github.com/Etyre/exercise-tracker">Exercise tracker iphone app</a></strong> - A phone app for logging workouts, with the data mirrored to a Google Sheet as the long-term record. Includes an interval timer.</li>
 <li><strong><a href="https://github.com/Etyre/EMA-app">Ecological Momentary Assessment iphone app</a></strong> - Random-interval experience sampling (EMA) app for iOS/Android, syncing to Google Sheets</li>
 <li><strong><a href="https://github.com/Etyre/randomized-activity-based-google-form-activater">Randomized presence checker</a></strong> - Opens a Google Form survey in the browser at random intervals, for experience sampling from a Mac</li>
-</ul>
-<h3 id="software-devlopement-and-ai-agent-management-tools">Software devlopement and AI agent management tools</h3>
-<ul class="list-depth-0">
-<li><strong><a href="https://github.com/Etyre/agent-coding-UI">Agent Coding UI</a></strong> - A Typora-style wrapper around terminal sessions for running several Claude Code sessions side by side, each labelled with the project it is in and showing which one is waiting for input, and none of which die when the app relaunches or the Mac reboots</li>
-<li><strong><a href="https://github.com/Etyre/llm-inbox">LLM inbox</a></strong> - A local web page for reading the messages that the models inside my apps send me, and talking back to the same model</li>
-<li><strong><a href="https://github.com/Etyre/ios-auto-deploy">iOS auto deploy</a></strong> - Keeps the iPhone's copy of each of my Flutter apps current with the latest commit, over Wi-Fi, with nothing to tap on the phone</li>
-<li><strong><a href="https://github.com/Etyre/claude-inbox">Claude inbox</a></strong> - Lets me send feature requests and bug reports for my projects from my phone, through my executive assistant agent, and have headless Claude Code build them on my laptop while I'm away</li>
-<li><strong><a href="https://github.com/Etyre/claude-usage-dashboard">Claude usage dashboard</a></strong> - A local, auto-updating dashboard of what I spend on Claude: tokens and dollars per day, per app, per model, and per billing source</li>
 </ul>
 <h3 id="composition-tools">Composition tools</h3>
 <ul class="list-depth-0">
@@ -102,18 +94,6 @@
 <h3 id="personal-espistemics-augmentation">Personal espistemics augmentation</h3>
 <ul class="list-depth-0">
 <li><strong><a href="https://github.com/Etyre/nosey-fact-checker">Nosey fact checker</a></strong> - A macOS menu bar app that watches my screen and flags statements that are false or misleading, using Claude</li>
-</ul>
-<h3 id="roam-and-anki-integrations">Roam and anki integrations</h3>
-<ul class="list-depth-0">
-<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/claude-chat">Claude in Roam / Claude in Logseq</a></strong> - Ask Claude from a block and get the reply streamed into nested blocks, then keep the thread going by typing in the next block</li>
-<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/auto-anki">Auto-anki</a></strong> - Claude writes and maintains Anki flashcards under a tagged block in Roam or Logseq, reading the surrounding blocks as source material</li>
-<li><strong><a href="https://github.com/Etyre/ankify_roam">ankify_roam</a></strong> - My fork of Taylor Mitchell's command-line tool that turns Roam blocks tagged #ankify into Anki notes and updates them in place on later runs. Fixes cloze-hint parsing and only writes the fields it owns</li>
-<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/ankify_logseq">ankify_logseq</a></strong> - A port of ankify_roam that syncs blocks tagged #ankify from a Logseq graph to Anki</li>
-<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/switching-from-roam-to-logseq">Roam to Logseq converter</a></strong> - A one-shot, reversible converter for moving a 300k-block Roam graph to Logseq, plus the hourly backup that protects the result</li>
-<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/logseq-plugins">Logseq plugins and Roam add-ons</a></strong> - Ten small plugins that recreate what I relied on in Roam: Roam-style inline checkboxes, random page, auto-collapse, expand buttons, template commands, page tag inheritance, backwards embeds, and persistent block ids</li>
-<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/otter-import">Otter import</a></strong> - Pulls my Otter.ai transcripts into Roam or Logseq, one block tree per recording</li>
-<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/llm-contact">LLM inbox for Roam and Logseq</a></strong> - Lets the models running inside my graph send me messages, which land in the shared LLM inbox below</li>
-<li><strong><a href="https://github.com/Etyre/folk-to-anki">Folk to Anki</a></strong> - Finds the people I've met or am about to meet (from my calendar) in a folk CRM and builds Anki cards for them from my networking templates</li>
 </ul>
 <h3 id="executive-function-support">Executive function support</h3>
 <ul class="list-depth-0">
@@ -131,6 +111,18 @@
 <li><strong><a href="https://github.com/Etyre/filtered-twitter">Filtered Twitter</a></strong> - A calm desktop client for X: one finite edition of about 100 posts a day, chosen for me, plus the replies and mentions that need an answer, and nothing that scrolls forever</li>
 <li><strong><a href="https://github.com/Etyre/twitter-link-to-threadreader">Open in ThreadReader</a></strong> - A small Chrome extension for reading Twitter threads without visiting Twitter: right-click or option-click any tweet link and the thread opens on ThreadReader instead</li>
 </ul>
+<h3 id="roam-and-anki-integrations">Roam and anki integrations</h3>
+<ul class="list-depth-0">
+<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/claude-chat">Claude in Roam / Claude in Logseq</a></strong> - Ask Claude from a block and get the reply streamed into nested blocks, then keep the thread going by typing in the next block</li>
+<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/auto-anki">Auto-anki</a></strong> - Claude writes and maintains Anki flashcards under a tagged block in Roam or Logseq, reading the surrounding blocks as source material</li>
+<li><strong><a href="https://github.com/Etyre/ankify_roam">ankify_roam</a></strong> - My fork of Taylor Mitchell's command-line tool that turns Roam blocks tagged #ankify into Anki notes and updates them in place on later runs. Fixes cloze-hint parsing and only writes the fields it owns</li>
+<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/ankify_logseq">ankify_logseq</a></strong> - A port of ankify_roam that syncs blocks tagged #ankify from a Logseq graph to Anki</li>
+<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/switching-from-roam-to-logseq">Roam to Logseq converter</a></strong> - A one-shot, reversible converter for moving a 300k-block Roam graph to Logseq, plus the hourly backup that protects the result</li>
+<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/logseq-plugins">Logseq plugins and Roam add-ons</a></strong> - Ten small plugins that recreate what I relied on in Roam: Roam-style inline checkboxes, random page, auto-collapse, expand buttons, template commands, page tag inheritance, backwards embeds, and persistent block ids</li>
+<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/otter-import">Otter import</a></strong> - Pulls my Otter.ai transcripts into Roam or Logseq, one block tree per recording</li>
+<li><strong><a href="https://github.com/Etyre/logseq-and-roam/tree/main/llm-contact">LLM inbox for Roam and Logseq</a></strong> - Lets the models running inside my graph send me messages, which land in the shared LLM inbox below</li>
+<li><strong><a href="https://github.com/Etyre/folk-to-anki">Folk to Anki</a></strong> - Finds the people I've met or am about to meet (from my calendar) in a folk CRM and builds Anki cards for them from my networking templates</li>
+</ul>
 <h3 id="personal-training-and-deliberate-practice-environments">Personal training and deliberate practice environments</h3>
 <ul class="list-depth-0">
 <li><a href="https://github.com/Etyre/arithmetic-training-app"><strong>Arithmetic training desktop app</strong></a> - A simple adaptive flashcard app for learning arthmetic</li>
@@ -145,6 +137,14 @@
 <li><strong><a href="https://github.com/Etyre/bumble-swiper">Bumble Swiper</a></strong> - A local web app that swipes Bumble for me, driving the app on an Android emulator. Claude gives each profile a Bayesian estimate of the probability that they're vegan or vegetarian, and likes above the threshold I set</li>
 </ul>
 </li>
+</ul>
+<h3 id="software-devlopement-and-ai-agent-management-tools">Software devlopement and AI agent management tools</h3>
+<ul class="list-depth-0">
+<li><strong><a href="https://github.com/Etyre/agent-coding-UI">Agent Coding UI</a></strong> - A Typora-style wrapper around terminal sessions for running several Claude Code sessions side by side, each labelled with the project it is in and showing which one is waiting for input, and none of which die when the app relaunches or the Mac reboots</li>
+<li><strong><a href="https://github.com/Etyre/llm-inbox">LLM inbox</a></strong> - A local web page for reading the messages that the models inside my apps send me, and talking back to the same model</li>
+<li><strong><a href="https://github.com/Etyre/ios-auto-deploy">iOS auto deploy</a></strong> - Keeps the iPhone's copy of each of my Flutter apps current with the latest commit, over Wi-Fi, with nothing to tap on the phone</li>
+<li><strong><a href="https://github.com/Etyre/claude-inbox">Claude inbox</a></strong> - Lets me send feature requests and bug reports for my projects from my phone, through my executive assistant agent, and have headless Claude Code build them on my laptop while I'm away</li>
+<li><strong><a href="https://github.com/Etyre/claude-usage-dashboard">Claude usage dashboard</a></strong> - A local, auto-updating dashboard of what I spend on Claude: tokens and dollars per day, per app, per model, and per billing source</li>
 </ul>
 <h3 id="other-utilities">Other utilities</h3>
 <ul class="list-depth-0">
