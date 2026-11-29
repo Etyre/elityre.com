@@ -3,6 +3,7 @@
 _Consistent habits, policies, and systems_
 
 - [Foundational habits](https://elityre.com/core-habits.html)
+- [What a locked-in life looks like for me](locked-in.md)
 - [Sleep process and policies](sleep.md)
 - [Exercise policy](exercise-policy.md)
 - [Stimulant and Supplement policy](https://wild-quit-ebe.notion.site/Stimulant-and-supplament-policy-ceaa8d7318fa4cea858c2998ade63127)
