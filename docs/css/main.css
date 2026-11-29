@@ -105,6 +105,16 @@ p {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 
+/* Block quotes: a vertical rule down the left edge marks the text as quoted */
+blockquote {
+    margin: 1.2em 0 1.2em 0.5em;
+    padding: 0.1em 0 0.1em 1em;
+    border-left: 3px solid #d5d5d5;
+}
+blockquote blockquote {
+    margin-left: 0;
+}
+
 .footnote {
     font-size: 0.9em;
     line-height: 1.1em;
