@@ -12,15 +12,13 @@ Everything else on this list is an input, something that I can do to increase my
 
 I want to make sure to create at least a little value, outside of myself, every single day.
 
-My first priority every day, after waking up well, is to sit down and write something. I'm not very picky about what I write. Sometimes a strategic document, to share with my collaborators. Often, an essay or blog post. If I'm pushing hard on a goal, I'll usually write something that relates to that goal.
+My first priority every day, after waking up well, is to sit down and write something. I'm not very picky about what I write. Sometimes a forecasting or strategy document to articulate my hypotheses and best guesses about what will happen or what to do. Sometimes a strategic memo to share with my collaborators. Often, an essay or blog post. If I'm pushing hard on a goal, I'll usually write something that relates to that goal.
 
-I typically have a long list of writing open loops, projects that are in some stage of writing, editing, or revising, so I basically always have something to write.
-
-Sometimes, instead of writing text, I'll hack on some software project, instead. That also counts.
+I typically have a long list of writing open loops, projects that are in some stage of writing, editing, or revising. So I basically always have something to write—I can open that list of open loops and pick some draft to develop to the next stage.
 
 Writing every day means that I'm always making some intellectual progress. It forces me to clarify my thoughts, and therefore leads me to think new thoughts.
 
-My minimal standard of completion is to work either 1) for a minimum of 40 minutes or 2) until I finish and ship what I am working on.
+My minimal standard of completion is to work either 1) for a minimum of 40 minutes or 2) until I finish and ship what I am working on to someone (even if only one person).
 
 My goal is to make sure that, when I look back on my day, I know that I got _something_ done, no matter what else is happening. If I'm maintaining good support habits and I wrote something or programmed something, but I didn't manage to do anything else that day, I consider that to be a minimal acceptable day.
 
@@ -30,11 +28,11 @@ My experience is that the quality of the first hour of my day is highly predicti
 
 I wake up to full alertness alert, ~instantly, and immediately get out of bed and start making progress.
 
-I don't usually use an alarm, instead waking up on the basis of my internal clock.
+I if I'm in rhythm, I don't use an alarm, instead waking up on the basis of my internal clock.
 
 (This takes a couple of days to train: I set the intention before I go to sleep, to wake up at a particular time. When I wake up in the morning, I check my watch. If the time is within an hour of my intended wakeup time, I'll get up. If it's earlier than that, I'll go back to sleep. Over a period of a few days, my actual wakeup time will adjust to match my intended wakeup time, until, typically, I'm waking up on the minute, close to instantaneously.)
 
-As soon as I wake up (and look at my watch to confirm it's my wake up time), I spring out of bed and do 25 push ups (or similar) to activate my physiology.
+As soon as I wake up (and look at my watch to confirm it's my wake up time), I spring out of bed and do 25 jumping jacks (or push ups or similar) to activate my physiology.
 
 I'll then have a series of steps in a morning routine (brushing my teeth, getting dressed, taking supplements, sometimes a meditation practice). I want to complete all of these, and get to work quickly, within 40 minutes at the longest (though 20 minutes is more typical).
 
@@ -48,7 +46,7 @@ See also my morning routine
 
 ### Exercise every day (and every other day at least)
 
-Exercise is approximately the only panacea. Being physically fit and healthy, makes it easier to do everything else.
+Exercise is approximately the only panacea. Being physically fit and healthy makes it easier to do everything else.
 
 When I'm in the habit of exercising every day, the activation energy required for going to exercise, even very intense exertion, is low—exercising every day is self-supporting.
 
@@ -58,11 +56,11 @@ See my [exercise policy](exercise-policy.html).
 
 ### Eat once a day
 
-One of the biggest things that can disrupt the energy of my day, if things have otherwise been going well and I've gotten momentum, is eating when I don't need to. Eating food can cause my energy and alertness to fall, and, in some cases, make me tired or sluggish.
+One of the biggest things that can disrupt the energy of my day, if things have otherwise been going well and I've gotten momentum, is eating when I don't need to. Eating food can cause my energy and alertness to crash, and, in some cases, make me tired or sluggish.
 
 I typically want to eat only one meal a day, around the time of my circadian dip, when my energy levels fall anyway, and when I often nap.
 
-To operationalize this, I only eat between the hours of 2:00 PM and 7:00 PM.
+To operationalize this, I only eat between the hours of 2:00 PM and 7:30 PM.
 
 In the past, I've had "eat only one meal a day", as an aspirational target, but in practice often deviated from that ideal. Adopting this time-based operationalization immediately caused me to be consistently hitting this ideal. If I'm tempted to eat, I simply check my watch: if it's during the window, then I eat, if not, then I wait. If I'm very hungry, I know that it won't be very long at all until 2:00, and that I can wait that long.
 
@@ -70,27 +68,9 @@ In the evenings, if I'm inclined to eat, I'll chew gum, or drink tea or non-dair
 
 See the section on food of my energy rhythms.
 
+## Abstain from audio content
+
+I used to listen to audiobooks and podcasts when I was walking from place to place or doing some errend that requires less than my full attention.
 
 
-Abstain from audio content
 
-
-
----
-
-Appendix: Some other things things that I do every day
-
-- Anki review
-
-- Work-priming
-
-- Naping
-- Evening routine
-
-Momentum habits
-
-- When I have an essay on my mind, sit down and write it immediately.
-- When I'm writing, don't stop until I've finished the first draft.
-- Start doing my work for the morning the night before, to load up context and saliency, and so that it isn't a cold start.
-- Run and/or take Ubers
-- Time tracking
