@@ -64,7 +64,7 @@ For example. I can memorize the sentence “cos(π/3) = 1/2“ but that sentence
 
 …compactly encodes not just the answer, but the structure of why that’s the answer. Rehearsing that image, I’m refreshing not some static words about cosin, but the concept of cosin.
 
-Similarly, the sentence “Xinjaing is a region in the north-west of China”, can require me to parse which direction “north-west” is, where this picture…
+Similarly, the sentence “Xinjaing is a region in the north-west of China”, can require me to parse which direction “north-west” is. In contrast, this picture…
 
 ![Map of China with Xinjiang highlighted in the north-west](images/xinjiang-in-china.png)
 
