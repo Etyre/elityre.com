@@ -40,7 +40,7 @@ I'll then have a series of steps in a morning routine (brushing my teeth, gettin
 
 For some reason it's crucial that I get dressed. Sometimes I've taken a shower in the morning, and instead of drying off with a towel, I'll throw on a robe, and allow myself to air dry. Wearing a robe instead of pants seems to be very predictive of being ineffective in early work blocks, often wasting the time reading random stuff on the internet. (Wearing workout short or sweatpants seems to be fine.) I make a point to get dressed quickly in my morning routine.
 
-To motivate speed, I track my scheduled wakeup time, my actual wakeup time, and the time when I start my first work block (almost always writing or programming, as noted above). My daily chcklist displays the time that I started my first independent focused work block (as judged by my focus monitor), and if it started within an hour of my measured wake-up time (as judged by oura).
+To motivate speed, I track my scheduled wakeup time, my actual wakeup time, and the time when I start my first work block (almost always writing or programming, as noted above). My daily checklist displays the time that I started my first independent focused work block (as judged by my focus monitor), and if it started within an hour of my measured wake-up time (as judged by oura).
 
 In the past, I've sometimes had a standing Focusmate session scheduled for this first work block, as a forcing function for getting up and getting going.
 
@@ -72,9 +72,9 @@ In the evenings, if I'm inclined to eat, I'll chew gum, or drink tea or non-dair
 
 See the section on food of my energy rhythms.
 
-## Abstain from passive audio content
+### Abstain from passive audio content
 
-I used to listen to audiobooks and podcasts when I was walking from place to place or doing some errend that requires less than my full attention. Oveall, I found this wasn't worth it.
+I used to listen to audiobooks and podcasts when I was walking from place to place or doing some errand that requires less than my full attention. Overall, I found this wasn't worth it.
 
 I don't actually absorb much or have new thoughts, unless I'm giving the material my full attention, and thinking about it. And furthermore listening to audio passively is distracting and disruptive. I would be walking somewhere, thinking that that's dead time, but then when I arrived, I would often delay whatever I had planned so that I could continue listening—to finish the podcast or the book chapter.
 

@@ -1,8 +1,41 @@
 # How I read
 
+### The point of reading
+I typically have three goals, in decreasing order of importance, when reading.
+
+1. To have new thoughts
+2. To learn and internalize new models
+3. To learn new facts
+
+The main 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 What I read
-
-
 
 * AI papers
 * History 
@@ -91,7 +124,9 @@ Almost always, I open what I'm reading on the left half of my screen and my note
 
 ## Speed reading and speech to text
 
-I usually read with speechify, either the speechify web app (for reading books) or the browser extension (for reading blog posts). 
+I usually read with speechify, either the speechify web app (for reading books) or the browser extension (for reading blog posts).
+
+
 
 This allows me to read both visually and auditorily at the same time. The moving cursor alone, without the audio allows me to read faster than I could unassisted.
 
