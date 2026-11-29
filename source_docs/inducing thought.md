@@ -6,7 +6,7 @@ I want to think more and better thoughts, on purpose.
 
 The following is a series of TAPs, habits, and systems that I use for inducing intentional thought.
 
-## Hotkey and triggers for explicit metacognition
+### Hotkey and triggers for explicit metacognition
 
 The two main ways, that I know of, for inducing reflective metacognitive awareness are 1) talking out loud and 2) writing. Both of these force me to clarify my thoughts enough that I have to take them as object, instead of vague background photo-thoughts, that aren't conscious enough to be evaluated or responded to.
 
@@ -39,7 +39,7 @@ Often, once I've noticed the trigger and taken it as object by making it explici
 
 But if I don't trigger explicit metacognition in the first place, I won't do any of that. That's why it matters so much that the switch to explicitly typing, is seamless, fast, and practiced.
 
-## Recording myself
+### Recording myself
 
 Talking out loud is overpowered. From 21 to about 24, I didn't have my own room, sleeping instead on couches or cubies in the group houses I lived in. Around 24, I decided to get my own room (not even a roommate!), close to doubling my living expenses, so that I could talk out loud while I worked.
 
@@ -49,9 +49,9 @@ This is the same effect of [rubber-ducking](https://www.lesswrong.com/posts/CJGK
 
 I'll sometimes walk around the neighborhood narrating to a recording as a way of thinking about something. I do this when I'm mulling on a problem, or reflecting on and making sense of something that's bothering me, or trying to massage ideas into workable sentences while I'm writing. I have an integation that automatically drops these recordings in my roam/logsq database.
 
-## TAPs and policies for reading
+### TAPs and policies for reading
 
-### Always write *something*
+#### Always write *something*
 
 For everything I read (a blog post, an article, a tweet thread, a book chapter), I force myself to write *something*, even if only a single sentence. That might be a summary of the key point, a question I have, an objection to the claim. This shifts reading from a (sometimes) passive activity to an active cognitive activity for me.
 
@@ -67,9 +67,9 @@ For bock chapters, in particular, I force myself to compress and summarize the k
 
 ### Quantitative reasoning
 
-#### Make quantities meaningful for myself
+_[note: this section is somewhat aspirational]_
 
-_[note: this section is still mostly aspirational]_
+#### Make quantities meaningful for myself
 
 Every time I read a number, I make a point to either visualize something, or make a verbal comparison to a known (or quickly looked up) reference quantity.
 
