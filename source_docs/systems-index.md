@@ -30,3 +30,7 @@ _Protocols, workflows, checklists_
 _Methodology notes_
 
 - [Energy and Intentionality modulation policies and practices](https://github.com/Etyre/Methodology-documents/blob/main/Energy%20and%20Intentionality%20Modulation.md)
+
+_Other_
+
+- [My standard system prompt for LLMs](system-prompts.md)
