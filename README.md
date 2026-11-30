@@ -60,6 +60,12 @@ Markdown normally treats any blank line between list items as making the whole l
 - Edit the source in a plain-text editor (e.g. iA Writer). Typora hides single blank lines between list items and rewrites them on save, so what it shows does not match the file.
 - Blank lines before an indented paragraph (a multi-paragraph item) or before non-list text behave as normal Markdown.
 
+#### Images
+
+Put image files in `source_docs/images/` and reference them from markdown as `![alt text](images/file.jpg)`. Each build copies new and updated files into `docs/images/`, so the same path works in a markdown preview and on the published site.
+
+Standard image formatting lives in `docs/css/main.css`: an image written in markdown this way is shown at most 85% of the width of the text column, and centered. Hand-written `<img>` tags in the HTML pages (the date page, the photo pages) are not affected and keep the size and placement they were given.
+
 ### Template Integration
 
 The script reads a Jinja2 template (e.g., page_template.html).

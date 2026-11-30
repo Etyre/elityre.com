@@ -44,7 +44,6 @@ Basically I want to write out the model that I learned from the text as a concep
 >           - seven members with technical expertise in AI safety and security
 >         - The Presidential Records act is amended so that any communications between the white house and AIs or the white house and the staff of frontier model companies, be recorded
 >         - Create new House and Senate Committees on Superintelligence Preparedness
->   - 2027
 > - Anki cards
 >   - What does Plan A's 2027 AI transparency act do? [two things] #ankify
 >     - Mandates that AI companies have to publicly release info (including model specifications, capabilities, and capability projections)

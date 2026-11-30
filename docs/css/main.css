@@ -115,6 +115,18 @@ blockquote blockquote {
     margin-left: 0;
 }
 
+/* Standard image formatting for images written in markdown: a little narrower
+   than the text column, and centered. A markdown image is one that sits inside
+   a paragraph and comes from the site's images/ folder. Hand-written <img>
+   tags (the date page, the photo pages) keep the size and placement they
+   were given. */
+.text p > img[src^="images/"]:not([width]) {
+    display: block;
+    max-width: 85%;
+    height: auto;
+    margin: 1.5em auto;
+}
+
 .footnote {
     font-size: 0.9em;
     line-height: 1.1em;
