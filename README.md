@@ -59,6 +59,7 @@ Markdown normally treats any blank line between list items as making the whole l
 - Between other blocks (paragraphs, headings, the end of a list), the first blank line is the normal break and each additional one becomes an empty `<div class="vgap">` one text line tall.
 - Edit the source in a plain-text editor (e.g. iA Writer). Typora hides single blank lines between list items and rewrites them on save, so what it shows does not match the file.
 - Blank lines before an indented paragraph (a multi-paragraph item) or before non-list text behave as normal Markdown.
+- Next to a horizontal rule (a `----` line), every blank line is rendered as one text line of space, the first included, because a rule has no paragraph gap of its own. Leave a blank line between text and the `----`, or the dashes turn that text into a heading.
 
 #### List indentation
 

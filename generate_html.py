@@ -307,6 +307,7 @@ class ListIndentExtension(Extension):
 GROUP_GAP_TOKEN = 'ELITYREGROUPGAPTOKEN'
 _GROUP_GAP_RE = re.compile(GROUP_GAP_TOKEN + r'(\d+)END')
 _LIST_ITEM_RE = re.compile(r'^(\s*(?:[-*+]|\d+[.)])\s+)')
+_RULE_RE = re.compile(r'^ {0,3}([-*_])(?: *\1){2,} *$')   # a horizontal rule line: ---, ***, ___
 VGAP_HTML = '<div class="vgap"></div>'
 
 class ListGapPreprocessor(Preprocessor):
@@ -347,8 +348,13 @@ class ListGapPreprocessor(Preprocessor):
             else:
                 # between ordinary blocks: one paragraph break plus a spacer per extra line
                 out.append('')
-                if k >= 2:
-                    out.extend([VGAP_HTML] * (k - 1))
+                # Next to a horizontal rule (a "----" line) there is no paragraph
+                # gap for the first blank line to stand for, so every blank line,
+                # the first included, becomes a spacer.
+                prev_is_rule = bool(_RULE_RE.match(prev)) and (len(out) < 3 or out[-3].strip() == '' or prev.lstrip()[0] != '-')
+                spacers = k if (prev_is_rule or _RULE_RE.match(nxt)) else k - 1
+                if spacers >= 1:
+                    out.extend([VGAP_HTML] * spacers)
                     out.append('')
             i = j
         return out
