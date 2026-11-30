@@ -112,7 +112,7 @@ Listening to audio books is even less efficient than reading paper or e ink book
 
 See also
 
-* [Passive Consumption and adddiction/distraction Policy](passive consumption policy.md)
+* [Passive Consumption and adddiction/distraction Policy](passive-consumption-policy.md)
 * Strategies for inducing thought
 * How I use spaced repetition
 

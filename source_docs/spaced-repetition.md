@@ -22,58 +22,58 @@ Then I reflatten that hierachy into a set of atomic anki cards.
 
 Basically I want to write out the model that I learned from the text as a conceptual hireachy, and then break that conceptual hierachy into a series of narrow and specific questions that as a whole add up to the articulated model.
 
->- Distillation
-    - Congress freaks out and passes the AI transparency act. 
-        - The act does the following
-            - Requires that frontier AI companies 
-                - publicly publish
-                    - Their AI model specs, 
-                    - Their current capabilities, and projected capabilities 3 months in the future
-                    - How they are using AI internally
-                - Try to catch their models red handed and report them to the government if they do.
-                - Tell the government how much compute they have and where it is.
-            - Establishes SPA, which can block training runs or internal or external deployments under these conditions:
-                - Information gathering powers
-                    - Issue suponias
-                    - embed onsight auditors
-                - Further, it can block training runs or internal external deployments 
-                    - Under two conditions
-                        - If a company is not following it's published model spec
-                        - If a company is attempting an intelligence explosion and the costs seem to outweigh the benefits.
-                - The decision making power of SPA is invested in an AI oversight board.
-                    - seven members with technical expertise in AI safety and security
-                - The Presidential Records act is amended so that any communications between the white house and AIs or the white house and the staff of frontier model companies, be recorded
-                - Create new House and Senate Committees on Superintelligence Preparedness
-    - 2027
->- Anki cards
-    - What does Plan A's 2027 AI transparency act do? [two things] #ankify
-        - Mandates that AI companies have to publicly release info (including model specifications, capabilities, and capability projections)
-        - Establishes SPA
-    - Plan A: What info does the 2027 transparency act mandate be public #ankify
-        - model specifications
-        - model capabilities
-        - capability projections
-    - Plan A: What info does the 2027 transparency act mandate be public #ankify
-      {model specifications}
-      {model capabilities}
-      {capability projections}
-    - Plan A: SPA #ankify
-        - Superintelligence Preparedness Agency 
-    - Plan A: What powers are granted to SPA? #ankify
-        - Powers to gather info from AI companies
-        - Powers to block training runs or internal/external deployments
-    - Plan A: What information gathering powers are granted to SPA? #ankify
-        - Sopenas
-        - Embedded observers
-    - Plan A: SPA is in what department? #ankify
-        - Department of Commerce
-    - Plan A: SPA can block {training runs} or {internal / external deployments}. #ankify
-    - Plan A: Under what conditions can SPA block training runs or deployments?
-        - AI company willfully ignoring their published model spec
-        - AI company is about to do an intelligence explosion, and it doesn't pass cost benefit.
-    - Plan A: Who has the decision-making authority to block training runs? #ankify
-        - SPA's AI oversight board
-    - Plan A: The AI oversight board is modeled on {the FED's board of Governors}.  #ankify
+> - Distillation
+>   - Congress freaks out and passes the AI transparency act.
+>     - The act does the following
+>       - Requires that frontier AI companies
+>         - publicly publish
+>           - Their AI model specs,
+>           - Their current capabilities, and projected capabilities 3 months in the future
+>           - How they are using AI internally
+>         - Try to catch their models red handed and report them to the government if they do.
+>         - Tell the government how much compute they have and where it is.
+>       - Establishes SPA, which can block training runs or internal or external deployments under these conditions:
+>         - Information gathering powers
+>           - Issue suponias
+>           - embed onsight auditors
+>         - Further, it can block training runs or internal external deployments
+>           - Under two conditions
+>             - If a company is not following it's published model spec
+>             - If a company is attempting an intelligence explosion and the costs seem to outweigh the benefits.
+>         - The decision making power of SPA is invested in an AI oversight board.
+>           - seven members with technical expertise in AI safety and security
+>         - The Presidential Records act is amended so that any communications between the white house and AIs or the white house and the staff of frontier model companies, be recorded
+>         - Create new House and Senate Committees on Superintelligence Preparedness
+>   - 2027
+> - Anki cards
+>   - What does Plan A's 2027 AI transparency act do? [two things] #ankify
+>     - Mandates that AI companies have to publicly release info (including model specifications, capabilities, and capability projections)
+>     - Establishes SPA
+>   - Plan A: What info does the 2027 transparency act mandate be public #ankify
+>     - model specifications
+>     - model capabilities
+>     - capability projections
+>   - Plan A: What info does the 2027 transparency act mandate be public #ankify
+>     {model specifications}
+>     {model capabilities}
+>     \{capability projections\}
+>   - Plan A: SPA #ankify
+>     - Superintelligence Preparedness Agency
+>   - Plan A: What powers are granted to SPA? #ankify
+>     - Powers to gather info from AI companies
+>     - Powers to block training runs or internal/external deployments
+>   - Plan A: What information gathering powers are granted to SPA? #ankify
+>     - Sopenas
+>     - Embedded observers
+>   - Plan A: SPA is in what department? #ankify
+>     - Department of Commerce
+>   - Plan A: SPA can block {training runs} or {internal / external deployments}. #ankify
+>   - Plan A: Under what conditions can SPA block training runs or deployments?
+>     - AI company willfully ignoring their published model spec
+>     - AI company is about to do an intelligence explosion, and it doesn't pass cost benefit.
+>   - Plan A: Who has the decision-making authority to block training runs? #ankify
+>     - SPA's AI oversight board
+>   - Plan A: The AI oversight board is modeled on {the FED's board of Governors}.  #ankify
 
 This practice forces me to understand the material before I make anki cards from it, and it helps defuse the temptation to make cards about mostly unimportant trivia. 
 
@@ -115,8 +115,8 @@ This means I’ll sometimes make the same card several ways, with the order reve
 
 eg
 
-* Strong national identity competes with strong {tribal / family} identity. #ankify
-* Strong tribal / family identity competes with strong {national} identity. #ankify
+>* Strong national identity competes with strong {tribal / family} identity. #ankify
+>* Strong tribal / family identity competes with strong {national} identity. #ankify
 
 #### Make it visual
 
@@ -152,11 +152,11 @@ If I’m making a card with a long cloze, I’ll often try to break it up into s
 
 eg
 
-* Before the 19th century, being born in one country or another was not tied to {1:huge differences} in {1:prosperity} or {1:opportunity}. #ankify
+>* Before the 19th century, being born in one country or another was not tied to {1:huge differences} in {1:prosperity} or {1:opportunity}. #ankify
 
 This is in contrast to
 
-* Before the 19th century, being born in one country or another was not tied to {huge differences in prosperity or opportunity}. #ankify
+>* Before the 19th century, being born in one country or another was not tied to {huge differences in prosperity or opportunity}. #ankify
 
 This way, the card will give me some of the structure of the sentences, to fill in, which makes it more likely that I’ll recall the whole idea. For the second card, I might answer “…huge differences in prosperity” leaving out “opportunity”.
 
@@ -164,16 +164,16 @@ Similarly, sometimes I’ll expose the first or last letters of the word in a cl
 
 eg
 
-* Hoover was very t{acitur}n. #ankify
+>* Hoover was very t{acitur}n. #ankify
 
-* Caffeine improves m{emory retrieval} time. #ankify
+>* Caffeine improves m{emory retrieval} time. #ankify
 
 I prefer to have a cloze occur near the end of a sentence, so that I don’t have to stubmble over it when reading the card. This means that I will sometimes make two cards, with the same sentence, except re-ordered, so that the cloze is always near the end.
 
 eg
 
-* In 1900, unless you lived within a mile of a railroad, traveling {1:even 5 miles} was {1:a whole day event}. #ankify
-* In 1900, traveling even 5 miles was a whole day event, unless {you lived within a mile of a railroad},. #ankify
+>* In 1900, unless you lived within a mile of a railroad, traveling {1:even 5 miles} was {1:a whole day event}. #ankify
+>* In 1900, traveling even 5 miles was a whole day event, unless {you lived within a mile of a railroad},. #ankify
 
 ### Networking and names and faces cards
 
@@ -184,7 +184,7 @@ I make anki cards to learn and maintain the names and faces of...
 
 The front of each card is a photo of the person (usually pulled from a google image search, linkedin, or a confrence profile photo). The back has their name and their "deal", their role in the world or the focus of their work.
 ![Example Anki card: a photo of Jeffrey Ladish on the front, with his name and role (Executive Director at Palisade Research) on the back](images/anki-person-card-example.png)
-For congressional members and staffers, have additional atomic cards for their key information.
+For congressional members and staffers, I make additional atomic cards for their key information.
 
 - [congressperson]'s state? #ankify
     - [state]
@@ -216,7 +216,7 @@ When I get a flashard *mostly* right, but I miss one part of it, I’ll give tha
 
 For instance…
 
-- A modum is the device that interfaces between a computer network and the phone network.
+>- A modum is the device that interfaces between a computer network and the phone network.
     - What is a modem? #ankify
         - A device that interfaces between a computer network and the phone system.
     - A modem interfaces between a computer network and {the phone system}. #ankify

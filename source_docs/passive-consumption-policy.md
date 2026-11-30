@@ -12,7 +12,7 @@ So I to make an explicit point not to do that.
 
 With a combination of intentional practice and external systems, I aim to set up my life so that I’m spending a minimal amount of time reading or doing anything in a shallow way, and to push myself towards full engagement instead.
 
-Part of this is active. And I use a [variety of strategies and habits](Inducing Thought.md) to induce active thinking, in places where I could fall into patterns of more or less unreflective consumption. 
+Part of this is active. And I use a [variety of strategies and habits](inducing-thought.md) to induce active thinking, in places where I could fall into patterns of more or less unreflective consumption. 
 
 Part of that is just straight up avoiding, or setting careful limits around, the kinds of dopamine loops that are reinforcing but not rewarding or productive.
 
