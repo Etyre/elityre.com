@@ -12,11 +12,78 @@ I review anki virtually every day.
 
 ## Flashcards
 
-#### Heuristics for Creating cards
+### Compress material and only then make cards
 
-**Be careful of memorizing names**
+I generated most of my anki cards in the process of reading—books, blogposts, or papers. Most of what I'm doing with anki is making the knowledge that I learn when reading permanent.
 
-The danger of spaced repetition flashcards is that they represent a temptation. There’s lots of info that’s not very important or useful, but can be easily represented by a flashcard, and lots of info that matter, but which can’t easily be.
+As I describe in How I Read <link, when it's published>, when making anki cards, I first distill the content of what I read into hierarchically organized notes (though sometimes it's mainly a flat list of key points), that force me to conceptualize and contextualize the material, and then making anki cards from that, instead of directly from reading the text, or from my inline-notes as I read the text.
+
+Then I reflatten that hierachy into a set of atomic anki cards.
+
+Basically I want to write out the model that I learned from the text as a conceptual hireachy, and then break that conceptual hierachy into a series of narrow and specific questions that as a whole add up to the articulated model.
+
+>- Distillation
+    - Congress freaks out and passes the AI transparency act. 
+        - The act does the following
+            - Requires that frontier AI companies 
+                - publicly publish
+                    - Their AI model specs, 
+                    - Their current capabilities, and projected capabilities 3 months in the future
+                    - How they are using AI internally
+                - Try to catch their models red handed and report them to the government if they do.
+                - Tell the government how much compute they have and where it is.
+            - Establishes SPA, which can block training runs or internal or external deployments under these conditions:
+                - Information gathering powers
+                    - Issue suponias
+                    - embed onsight auditors
+                - Further, it can block training runs or internal external deployments 
+                    - Under two conditions
+                        - If a company is not following it's published model spec
+                        - If a company is attempting an intelligence explosion and the costs seem to outweigh the benefits.
+                - The decision making power of SPA is invested in an AI oversight board.
+                    - seven members with technical expertise in AI safety and security
+                - The Presidential Records act is amended so that any communications between the white house and AIs or the white house and the staff of frontier model companies, be recorded
+                - Create new House and Senate Committees on Superintelligence Preparedness
+    - 2027
+>- Anki cards
+    - What does Plan A's 2027 AI transparency act do? [two things] #ankify
+        - Mandates that AI companies have to publicly release info (including model specifications, capabilities, and capability projections)
+        - Establishes SPA
+    - Plan A: What info does the 2027 transparency act mandate be public #ankify
+        - model specifications
+        - model capabilities
+        - capability projections
+    - Plan A: What info does the 2027 transparency act mandate be public #ankify
+      {model specifications}
+      {model capabilities}
+      {capability projections}
+    - Plan A: SPA #ankify
+        - Superintelligence Preparedness Agency 
+    - Plan A: What powers are granted to SPA? #ankify
+        - Powers to gather info from AI companies
+        - Powers to block training runs or internal/external deployments
+    - Plan A: What information gathering powers are granted to SPA? #ankify
+        - Sopenas
+        - Embedded observers
+    - Plan A: SPA is in what department? #ankify
+        - Department of Commerce
+    - Plan A: SPA can block {training runs} or {internal / external deployments}. #ankify
+    - Plan A: Under what conditions can SPA block training runs or deployments?
+        - AI company willfully ignoring their published model spec
+        - AI company is about to do an intelligence explosion, and it doesn't pass cost benefit.
+    - Plan A: Who has the decision-making authority to block training runs? #ankify
+        - SPA's AI oversight board
+    - Plan A: The AI oversight board is modeled on {the FED's board of Governors}.  #ankify
+
+This practice forces me to understand the material before I make anki cards from it, and it helps defuse the temptation to make cards about mostly unimportant trivia. 
+
+Before I did this I would make cards in my notes as I read, but this would cause me to prioritize the wrong things—the material that is already relatively atomic, but isn't crucial to the conceptual model being conveyed by the xets..
+
+### Heuristics for Creating cards
+
+#### Be careful of memorizing names
+
+A danger of spaced repetition flashcards is that they represent a temptation to memorize trivia. There’s lots of info that’s not very important or useful, but can be easily represented by a flashcard, and lots of info that matters, but which can’t easily be (without some cognitive work).
 
 One specific danger is learning a bunch of names for things.
 
@@ -29,38 +96,39 @@ From Fynman’s *The Making of Scientist*:
 > *But it was the opposite. He had already taught me: "See that bird?" he says. "It's a Spencer's warbler." (I knew he didn't know the real name.) "Well, in Italian, it's a Chutto Lapittida. In Portuguese, it's a Bom da Peida. In Chinese, it's a Chung-long-tah, and in Japanese, it's a Katano Tekeda. You can know the name of that bird in all the languages of the world, but when you're finished, you'll know absolutely nothing whatever about the bird. You'll only know about humans in different places, and what they call the bird. So let's look at the bird and see what it's doing-that's what counts." (I learned very early the difference between knowing the name of something and knowing something.)*
 
 Sometimes it is helpful to have memorized a bunch of technical terms, if it allows me to read a literature. But most cards that are about what something is *called* are a waste of my time.
+
 When a card comes up that is only about something’s name, and not relating some meaningful information to some other meaningful information, I suspend it on the spot.
 
-**8 syllables or less**
+#### 8 syllables or less
 
-In general, I try to compress the core idea or question of a card down to 8 syllables or less. I want my flashcard to be atomic units
+In general, I try to compress the core idea or question of a card down to 8 syllables or less. I want my flashcard to be atomic units.
 
 However, sometimes the idea that I’m wanting to capture is nuanced, and I don’t want to compress it to something that leaves out the nuance, in which case I’ll allow myself a long sentence.
 
 For instance, most cards are about facts about the world, but some of them are about claims that papers or authors have made, and I don’t want to compress those down to claims about the world, instead of claims about people’s beliefs.
 
-**Cloze cards**
+#### Cloze cards
 
 For cloze deletion cards, I typically want the cloze to be near the end of the sentence, to make the card faster to parse.
 
-This means I’ll sometimes make the same card, expect with the order reversed, so that the cloze is at the end.
+This means I’ll sometimes make the same card several ways, with the order reversed, so that the cloze is at the end.
 
 eg
 
 * Strong national identity competes with strong {tribal / family} identity. #ankify
 * Strong tribal / family identity competes with strong {national} identity. #ankify
 
-**Make it visual**
+#### Make it visual
 
 I often want knowledge I’m encoding to include a flash of visual imagery representing that knowledge.
 
-The study of mnemonics shows that the visual memory system is stronger than phonetic memory: vivid visual memory is much stronger and more robust auditory memory.
+The mnemonic practices shows that the visual memory system is stronger than phonetic memory: vivid visual memory is much stronger and more robust auditory memory.
 
 Furthermore, I want to to be encoding the necessary logical structure of ideas, not arbitrary phonemes. An image or a diagram can often capture the meaning of an idea in better than text.
 
 For example. I can memorize the sentence “cos(π/3) = 1/2“ but that sentence, in of itself doesn’t have a logic to it. Where as the image…
 
-&lt;get an image of of the unit circle with an angle at pi/3, the adjacent side highlighted red, and the sides of the 30-60-90 degree triangle labeled.&gt;
+![Unit circle with an angle of π/3: the adjacent side, of length 1/2, is highlighted in red, and the other sides of the 30-60-90 triangle are labeled 1 and √3/2](images/unit-circle-pi-3.jpg)
 
 …compactly encodes not just the answer, but the structure of why that’s the answer. Rehearsing that image, I’m refreshing not some static words about cosin, but the concept of cosin.
 
@@ -68,17 +136,17 @@ Similarly, the sentence “Xinjaing is a region in the north-west of China”, c
 
 ![Map of China with Xinjiang highlighted in the north-west](images/xinjiang-in-china.png)
 
-…makes the location info available at a glance. When I think of Xinjaing, I want to have a fast pseudo-visual flash of that map in my mind.
+…makes the location info accessible at a glance. When I think of Xinjaing, I want to have a fast pseudo-visual flash of that map in my mind.
 
-Similarly, [neuroscience sentence] is a sentence that could be word salad, but paired with this image, it is immediately meaningful.
-
-And the easiest way to induce that is to just have the answer to a flash card have a visual component.
+<!--Similarly, [neuroscience sentence] is a sentence that could be word salad, but paired with this image, it is immediately meaningful.-->
 
 I’ll often do a quick google image search to find an image diagram or diagram to include in a cards.
 
 When I review “What fraction of American slave laborers were children?” (about a third), I want to be visualizing children picking cotton in the field. I want this fact to be integrated into my visualization of the antebellum South, so that every time I’m thinking about that society, part of the background that is present to me is that many of the slaves are children.
 
-**Clozes**
+![Historical photograph of adults and children picking cotton in a field](images/children-picking-cotton.jpg)
+
+#### Clozes
 
 If I’m making a card with a long cloze, I’ll often try to break it up into several parallel clozes, with simple words like prepositions in the space between them.
 
@@ -96,9 +164,9 @@ Similarly, sometimes I’ll expose the first or last letters of the word in a cl
 
 eg
 
-Hoover was very t{acitur}n. #ankify
+* Hoover was very t{acitur}n. #ankify
 
-Caffeine improves m{emory retrieval} time. #ankify
+* Caffeine improves m{emory retrieval} time. #ankify
 
 I prefer to have a cloze occur near the end of a sentence, so that I don’t have to stubmble over it when reading the card. This means that I will sometimes make two cards, with the same sentence, except re-ordered, so that the cloze is always near the end.
 
@@ -107,9 +175,36 @@ eg
 * In 1900, unless you lived within a mile of a railroad, traveling {1:even 5 miles} was {1:a whole day event}. #ankify
 * In 1900, traveling even 5 miles was a whole day event, unless {you lived within a mile of a railroad},. #ankify
 
-**Factchecking**
+### Networking and names and faces cards
 
-#### When reviewing
+I make anki cards to learn and maintain the names and faces of...
+
+1) People that I've met with
+2) Congresspeople who have some relevance to AI-related legislation.
+
+The front of each card is a photo of the person (usually pulled from a google image search, linkedin, or a confrence profile photo). The back has their name and their "deal", their role in the world or the focus of their work.
+![Example Anki card: a photo of Jeffrey Ladish on the front, with his name and role (Executive Director at Palisade Research) on the back](images/anki-person-card-example.png)
+For congressional members and staffers, have additional atomic cards for their key information.
+
+- [congressperson]'s state? #ankify
+    - [state]
+- [congressperson]'s party? #ankify
+    - [party]
+- {[congressperson]} is the ranking member / chairman of {committee} committee. #ankify
+* Who is the [ranking member / chairman] of the [commitee]?
+        - [name]
+         [photo]
+
+- [Staffer]'s office? #ankify
+    - [office]
+- [staffer]'s party?
+    - [party]
+
+I use an integration with Palisade's CRM and my calendar to make cards for each staffer that I'm scheduled to meet with, ideally with a bit of lead time so that I already know their name and face, as well as the name, face, and political details of their member, by the time that I first meet with them.
+
+I also make similar cards for people that I meet at confrences or that I identify as interesting to talk with before attending the confrence.
+
+### When reviewing
 
 When doing my daily review, I read the questions and state the answers out loud.
 
@@ -119,35 +214,32 @@ When that happens, I’ll just set the due date of the second card for 10-30 day
 
 When I get a flashard *mostly* right, but I miss one part of it, I’ll give that card a pass and also make a new flashcard that focuses specifically on the part that missed.
 
-For instance… [https://roamresearch.com/#/app/eli/page/8N-JhDWaW](https://roamresearch.com/#/app/eli/page/8N-JhDWaW)
+For instance…
 
-**Modifying the cards**
+- A modum is the device that interfaces between a computer network and the phone network.
+    - What is a modem? #ankify
+        - A device that interfaces between a computer network and the phone system.
+    - A modem interfaces between a computer network and {the phone system}. #ankify
+
+#### Modifying the cards
 
 As I’m reviewing cards I’ll edit them, particularly to change the wording to make it shorter.
 
-Semi-regularly a question will come up, and when I answer it, I find that the answer that I’ll generate is more tighly-worded than the one on the card. In those cases, I’ll change the answer to reflect the one I generated.
+Semi-regularly a question will come up, and when I answer it, I find that the answer that I generate is more tighly-worded than the one on the card. In those cases, I’ll change the answer to reflect the one I generated.
 
-* What percentage of Palestine's population were Jews at the end of WWI? #ankify
-  * About 8%
-
-to
-
-* What percentage of Palestine was Jewish in post-WWI? #ankify
-  * About 8%
-
-**Date and number cards**
+#### Date and number cards
 
 When a card asking for a date comes up, and I don’t remeber the precise date, I’ll try to make an informed guess: in which decade did the event happen, or maybe bookending it between two events that are firmly anchored in my mental timeline. If my informed guess is roughly right, I’ll mark the card as “hard”, not “again”.
 
 My goal is not (mostly) to seem impressive at parties by having memorized the exact dates of specific events, but to have a background sense of the trends and trajectories of the world, of what happened when.
 
-The same basic principle applies to questions of quantities (”How many slaves in the US in 1860?”, )
+The same basic principle applies to questions of quantities (eg "How many slaves in the US in 1860?”).
 
-If I don’t remember the number I’ll make a rough order of magnitude estimate, using information that I know, maybe estimating bounds that seem to high and too low. If my estimate is within an order of magnitude, I’ll mark the card as “hard”, instead of “again.”
+If I don’t remember the number, I’ll make a rough order of magnitude estimate, using information that I know, maybe estimating bounds that seem to high and too low. If my estimate is within an order of magnitude, I’ll mark the card as “hard”, instead of “again.”
 
-**Arithmetic cards**
+#### Arithmetic cards
 
-I’ve struggled with basic arithmetic for my whole life. One of the things that I use anki flashcards for is for learning (progressively larger) math facts.
+I’ve struggled with basic arithmetic for my whole life. One of the things that I use anki flashcards for is for learning (progressively larger) math facts. (Though mostly I've trained my mental arithmetic with a separate [math-fact training app](https://github.com/Etyre/arithmetic-training-app).)
 
 As described elsewhere, I want my mental representation of atomic arithmetic facts to feel like expressions of essential see-at-a-glance logic, not merely arbitrary phonemes, that could just as well be in a different pattern. For each math fact, I’ll close my eyes and pseudo-visualize a pattern of pseudo-dots, grouped in patterns of 10\*. eg 5 + 7, is 5 dots, plus 5 dot to get to ten, and an additional 2 dots.
 
@@ -159,13 +251,13 @@ When I have a more complicated arithmetic fact whose answer I can’t recall, I 
 
 I’m wanting to train a sense of which answers feel right, so that if I make an arithmetic error a part of me will recognized that an answer feels wrong.
 
-\*- I say “pseudo-visualize” pseudo-dots, because I’m not quite visualizing them crisply and eidetically. I
+\*- I say “pseudo-visualize” "pseudo-dots", because I’m not quite visualizing them crisply and eidetically.
 
 **Spelling cards**
 
 I have a special card type for practicing spellings, with an audio file and a free-entry text field. When the card comes up the word is read aloud and I type it in.
 
-(When I misspell a word in my regular life, I’ll practice typing it out three times, in roam, and then tag it #[[words to be careful of when typing]], and a “todo” flag. Periodically, I’ll go back and manually make anki cards for all those words.)
+(In the past, when I've mispelled a word in my regular life, I'd practice typing it out three times, in roam, and then tag it #[[words to be careful of when typing]], and a “todo” flag. Periodically, I’ll go back and manually make anki cards for all those words.)
 
 The main way that I learn spellings is phonetically—I rehearse the “spelling pronunciation” of a word.
 
@@ -179,13 +271,16 @@ eg
 
 I put this mnemonic, or a phonetic spelling of the word in the note field of the anki card, so it is shown with the answer.
 
-### Other flashcard formats
+### Other flashcard formats that I use
 
-#### Spelling / typing practice
+* Image occlusion cards - These show an image with part of the image covered, and then revealed after I guess/recall an answer. I use these for learning neuroanatomy primarily, but also for learning the parts of a diagram.
+----
+## Appendix: Learning chunks system/ Placeholder card system [mostly deprecated]
 
-#### Hotkeys
+In 2022 to 2025 I experimented with a system built out of anki cards that linked to roam pages, for engaging with longer form material on a spaced repetition schedele.
 
-## Learning chunks system/ Placeholder card system
+I have stopped doing this because it was so time intensive, and mostly use other systems instead. But I'm leaving this section, including the dangling sentences, as a historical artifact.
+...
 
 In addition to reviewing flashcards in spaced repetition, as is the typical use case, I have a hacked-together a multi-tiered system of different kinds of anki cards, which act as placeholders for content that I want review or or work with on a spaced repetition schedule.
 

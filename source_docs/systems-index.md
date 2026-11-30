@@ -13,7 +13,7 @@ _Consistent habits, policies, and systems_
 - [My GTD system](https://wild-quit-ebe.notion.site/My-GTD-system-22ee6822d26545c0820c8c6becf17f00?pvs=4)
 - [Strategies for intentionally inducing thought](inducing-thought.md)
 - How I read
-- How I use Spaced Repetition
+- [How I use Spaced Repetition](spaced-repetition.md)
 - [Financial Policies](financial-policies.html)
 - [Personal computer setup](computer-setup.md)
 

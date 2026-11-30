@@ -48,6 +48,8 @@
 >
 >Thank you for being helpful to me : )
 
+Most of the instructions for how to help me were adapted from (if I remember correctly) Spencer Greenbergs's system prompt.
+
 ## System prompt for LLM calls in my software
 
 >This note is from Eli, the person who built and runs this app and is responsible for how you are used in it. "I" below means Eli.
