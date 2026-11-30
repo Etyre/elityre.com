@@ -60,6 +60,12 @@ Markdown normally treats any blank line between list items as making the whole l
 - Edit the source in a plain-text editor (e.g. iA Writer). Typora hides single blank lines between list items and rewrites them on save, so what it shows does not match the file.
 - Blank lines before an indented paragraph (a multi-paragraph item) or before non-list text behave as normal Markdown.
 
+#### List indentation
+
+The standard is two spaces per level of nesting, which is what Tab inserts in Literal (the editor these files are written in), and the source files are kept that way. The script is tolerant of anything else, though: nested lists follow the indentation used in the markdown, whether that is two spaces per level, four, tabs, or a mix. An item indented further than the item above it becomes that item's child; an item at the same indent is a sibling. (The Markdown library on its own only nests at one fixed indent width, so the script normalizes the indentation before converting.)
+
+The same holds inside a blockquote. An indented list line that leaves off the `>` but directly follows a quoted list line is treated as part of the same quoted list.
+
 #### Images
 
 Put image files in `source_docs/images/` and reference them from markdown as `![alt text](images/file.jpg)`. Each build copies new and updated files into `docs/images/`, so the same path works in a markdown preview and on the published site.

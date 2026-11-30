@@ -13,7 +13,7 @@
 8. Eating only between 2:00 and 7:30 pm
 9. An intentionality block almost every day
 10. Reflection journaling once or twice a week
-    * Articulating and addressing tacit disinterests, disengagements, internal frictions, internal conflicts, surfacing  and solving practical problems and blockers
+  * Articulating and addressing tacit disinterests, disengagements, internal frictions, internal conflicts, surfacing  and solving practical problems and blockers
 11. Sleep supplements
 12. Sleep interventions
 13. Daily preparation: check tomorrow's calendar, plan tomorrow

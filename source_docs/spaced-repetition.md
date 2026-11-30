@@ -12,7 +12,7 @@ I review anki virtually every day.
 
 ## Flashcards
 
-### Compress material and only then make cards
+### Distill material first, then make cards
 
 I generated most of my anki cards in the process of reading—books, blogposts, or papers. Most of what I'm doing with anki is making the knowledge that I learn when reading permanent.
 
@@ -74,9 +74,11 @@ Basically I want to write out the model that I learned from the text as a concep
 >     - SPA's AI oversight board
 >   - Plan A: The AI oversight board is modeled on {the FED's board of Governors}.  #ankify
 
-This practice forces me to understand the material before I make anki cards from it, and it helps defuse the temptation to make cards about mostly unimportant trivia. 
+This practice forces me to understand the material before I make anki cards from it, and it helps defuse the temptation to make cards about mostly unimportant trivia.
 
-Before I did this I would make cards in my notes as I read, but this would cause me to prioritize the wrong things—the material that is already relatively atomic, but isn't crucial to the conceptual model being conveyed by the xets..
+Before I did this I would make cards in my notes as I read, but this would cause me to prioritize the wrong things—the material that is already relatively atomic, but isn't crucial to the conceptual model being conveyed by the text.
+
+I'm experimenting with having an AI agent do the step of converting the hirachical representation into atomic flashcards, but I haven't yet tuned the instructions well enough for the model to identify the correct facts or make well-crafted flashcards.
 
 ### Heuristics for Creating cards
 
@@ -186,18 +188,18 @@ The front of each card is a photo of the person (usually pulled from a google im
 For congressional members and staffers, I make additional atomic cards for their key information.
 
 - [congressperson]'s state? #ankify
-    - [state]
+  - [state]
 - [congressperson]'s party? #ankify
-    - [party]
+  - [party]
 - {[congressperson]} is the ranking member / chairman of {committee} committee. #ankify
 * Who is the [ranking member / chairman] of the [commitee]?
-        - [name]
-         [photo]
+  - [name]
+    [photo]
 
 - [Staffer]'s office? #ankify
-    - [office]
+  - [office]
 - [staffer]'s party?
-    - [party]
+  - [party]
 
 I use an integration with Palisade's CRM and my calendar to make cards for each staffer that I'm scheduled to meet with, ideally with a bit of lead time so that I already know their name and face, as well as the name, face, and political details of their member, by the time that I first meet with them.
 
@@ -216,9 +218,9 @@ When I get a flashard *mostly* right, but I miss one part of it, I’ll give tha
 For instance…
 
 >- A modum is the device that interfaces between a computer network and the phone network.
-    - What is a modem? #ankify
-        - A device that interfaces between a computer network and the phone system.
-    - A modem interfaces between a computer network and {the phone system}. #ankify
+>   - What is a modem? #ankify
+>     - A device that interfaces between a computer network and the phone system.
+>   - A modem interfaces between a computer network and {the phone system}. #ankify
 
 #### Modifying the cards
 
@@ -273,6 +275,40 @@ I put this mnemonic, or a phonetic spelling of the word in the note field of the
 ### Other flashcard formats that I use
 
 * Image occlusion cards - These show an image with part of the image covered, and then revealed after I guess/recall an answer. I use these for learning neuroanatomy primarily, but also for learning the parts of a diagram.
+
+## Scheduling
+
+I have one daily review deck with a few different sub decks, including decks for different card types.
+
+That deck serves me only 5 new cards a day, which is tuned so that doing an anki review takes about 10 minutes each day.
+
+### Roam-sync scheduling
+
+Most of my cards are are sourced from reading and synced from roam. For those, I've set...
+
+* Learning steps: 5m
+* Graduating Intreval: 2 days
+* Easy Interval: 80 days
+
+The idea here is that some cards will be already familiar and easy to recall by the first time that they show up (just from having done the reading originally), and for those I want a long interval, while there will be other cards that will require a more typical successive review schedule.
+
+The easy interval is set to 80 days, because my medium-term memory for what I read is pretty good by default. Often I won't be served a card for the first time until many weeks after I've added it (since I typically have a backlog of a hundred or so new unseen cards, from which my anki samples a five new cards randomly, every day), and I'll remember it fine.
+
+I successfully recall roam-sync cards that I marked "easy" 60 days later, about 91% of the time.
+
+When I have used a 90 day "easy" interval, I have successful recall from an marked-"easy" card 87% of the time (though most of these were overdue by the time I reviewed them, somewhat depressing the number).
+
+| Setting | Cards reviewed again | Recalled    | 95% range  | Median actual gap |
+| ------- | -------------------- | ----------- | ---------- | ----------------- |
+| 60-day  | 755                  | 91.1% (688) | 88.9–93.0% | 63 days           |
+| 90-day  | 85                   | 87.1% (74)  | 78.3–92.6% | 113 days          |
+
+I also have a leach threshold of 2 for my roam-sync deck. If something from my reading doesn't stick, it usually isn't wroth bothering with.
+
+### Other decks
+
+Networking cards, image occlusion cards, and roam-sync cards that are marked qualitative, require more frequent reviews and have the default anki scheduling settings.
+
 ----
 ## Appendix: Learning chunks system/ Placeholder card system [mostly deprecated]
 

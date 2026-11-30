@@ -64,7 +64,7 @@
 <p>Additionally, I use anki in a more unconventional way, with anki cards in designated decks serving as placeholders for and links to specific roam pages. I use this to facilitate returning to individual pieces of content, each a holistic chunk, on a pseudo spaced repetition schedule.</p>
 <p>I review anki virtually every day.</p>
 <h2 id="flashcards">Flashcards</h2>
-<h3 id="compress-material-and-only-then-make-cards">Compress material and only then make cards</h3>
+<h3 id="distill-material-first-then-make-cards">Distill material first, then make cards</h3>
 <p>I generated most of my anki cards in the process of reading—books, blogposts, or papers. Most of what I'm doing with anki is making the knowledge that I learn when reading permanent.</p>
 <p>As I describe in How I Read <link, when it's published>, when making anki cards, I first distill the content of what I read into hierarchically organized notes (though sometimes it's mainly a flat list of key points), that force me to conceptualize and contextualize the material, and then making anki cards from that, instead of directly from reading the text, or from my inline-notes as I read the text.</p>
 <p>Then I reflatten that hierachy into a set of atomic anki cards.</p>
@@ -162,8 +162,9 @@
 </li>
 </ul>
 </blockquote>
-<p>This practice forces me to understand the material before I make anki cards from it, and it helps defuse the temptation to make cards about mostly unimportant trivia. </p>
-<p>Before I did this I would make cards in my notes as I read, but this would cause me to prioritize the wrong things—the material that is already relatively atomic, but isn't crucial to the conceptual model being conveyed by the xets..</p>
+<p>This practice forces me to understand the material before I make anki cards from it, and it helps defuse the temptation to make cards about mostly unimportant trivia.</p>
+<p>Before I did this I would make cards in my notes as I read, but this would cause me to prioritize the wrong things—the material that is already relatively atomic, but isn't crucial to the conceptual model being conveyed by the text.</p>
+<p>I'm experimenting with having an AI agent do the step of converting the hirachical representation into atomic flashcards, but I haven't yet tuned the instructions well enough for the model to identify the correct facts or make well-crafted flashcards.</p>
 <h3 id="heuristics-for-creating-cards">Heuristics for Creating cards</h3>
 <h4 id="be-careful-of-memorizing-names">Be careful of memorizing names</h4>
 <p>A danger of spaced repetition flashcards is that they represent a temptation to memorize trivia. There’s lots of info that’s not very important or useful, but can be easily represented by a flashcard, and lots of info that matters, but which can’t easily be (without some cognitive work).</p>
@@ -248,22 +249,32 @@
 <img alt="Example Anki card: a photo of Jeffrey Ladish on the front, with his name and role (Executive Director at Palisade Research) on the back" src="images/anki-person-card-example.png"><br>
 For congressional members and staffers, I make additional atomic cards for their key information.</p>
 <ul class="list-depth-0">
-<li>[congressperson]'s state? #ankify<br>
-    - [state]</li>
-<li>[congressperson]'s party? #ankify<br>
-    - [party]</li>
+<li>[congressperson]'s state? #ankify<ul class="list-depth-1">
+<li>[state]</li>
+</ul>
+</li>
+<li>[congressperson]'s party? #ankify<ul class="list-depth-1">
+<li>[party]</li>
+</ul>
+</li>
 <li>{[congressperson]} is the ranking member / chairman of {committee} committee. #ankify</li>
 <li>
-<p>Who is the [ranking member / chairman] of the [commitee]?<br>
-        - [name]<br>
-         [photo]</p>
+<p>Who is the [ranking member / chairman] of the [commitee]?</p>
+<ul class="list-depth-1">
+<li>[name]<br>
+  [photo]</li>
+</ul>
 </li>
 <li class="group-gap">
-<p>[Staffer]'s office? #ankify<br>
-    - [office]</p>
+<p>[Staffer]'s office? #ankify</p>
+<ul class="list-depth-1">
+<li>[office]</li>
+</ul>
 </li>
-<li>[staffer]'s party?<br>
-    - [party]</li>
+<li>[staffer]'s party?<ul class="list-depth-1">
+<li>[party]</li>
+</ul>
+</li>
 </ul>
 <p>I use an integration with Palisade's CRM and my calendar to make cards for each staffer that I'm scheduled to meet with, ideally with a bit of lead time so that I already know their name and face, as well as the name, face, and political details of their member, by the time that I first meet with them.</p>
 <p>I also make similar cards for people that I meet at confrences or that I identify as interesting to talk with before attending the confrence.</p>
@@ -275,10 +286,14 @@ For congressional members and staffers, I make additional atomic cards for their
 <p>For instance…</p>
 <blockquote>
 <ul class="list-depth-0">
-<li>A modum is the device that interfaces between a computer network and the phone network.<br>
-    - What is a modem? #ankify<br>
-        - A device that interfaces between a computer network and the phone system.<br>
-    - A modem interfaces between a computer network and {the phone system}. #ankify</li>
+<li>A modum is the device that interfaces between a computer network and the phone network.<ul class="list-depth-1">
+<li>What is a modem? #ankify<ul class="list-depth-2">
+<li>A device that interfaces between a computer network and the phone system.</li>
+</ul>
+</li>
+<li>A modem interfaces between a computer network and {the phone system}. #ankify</li>
+</ul>
+</li>
 </ul>
 </blockquote>
 <h4 id="modifying-the-cards">Modifying the cards</h4>
@@ -310,7 +325,54 @@ For congressional members and staffers, I make additional atomic cards for their
 </ul>
 <p>I put this mnemonic, or a phonetic spelling of the word in the note field of the anki card, so it is shown with the answer.</p>
 <h3 id="other-flashcard-formats-that-i-use">Other flashcard formats that I use</h3>
-<h2 id="image-occlusion-cards-these-show-an-image-with-part-of-the-image-covered-and-then-revealed-after-i-guessrecall-an-answer-i-use-these-for-learning-neuroanatomy-primarily-but-also-for-learning-the-parts-of-a-diagram">* Image occlusion cards - These show an image with part of the image covered, and then revealed after I guess/recall an answer. I use these for learning neuroanatomy primarily, but also for learning the parts of a diagram.</h2>
+<ul class="list-depth-0">
+<li>Image occlusion cards - These show an image with part of the image covered, and then revealed after I guess/recall an answer. I use these for learning neuroanatomy primarily, but also for learning the parts of a diagram.</li>
+</ul>
+<h2 id="scheduling">Scheduling</h2>
+<p>I have one daily review deck with a few different sub decks, including decks for different card types.</p>
+<p>That deck serves me only 5 new cards a day, which is tuned so that doing an anki review takes about 10 minutes each day.</p>
+<h3 id="roam-sync-scheduling">Roam-sync scheduling</h3>
+<p>Most of my cards are are sourced from reading and synced from roam. For those, I've set...</p>
+<ul class="list-depth-0">
+<li>Learning steps: 5m</li>
+<li>Graduating Intreval: 2 days</li>
+<li>Easy Interval: 80 days</li>
+</ul>
+<p>The idea here is that some cards will be already familiar and easy to recall by the first time that they show up (just from having done the reading originally), and for those I want a long interval, while there will be other cards that will require a more typical successive review schedule.</p>
+<p>The easy interval is set to 80 days, because my medium-term memory for what I read is pretty good by default. Often I won't be served a card for the first time until many weeks after I've added it (since I typically have a backlog of a hundred or so new unseen cards, from which my anki samples a five new cards randomly, every day), and I'll remember it fine.</p>
+<p>I successfully recall roam-sync cards that I marked "easy" 60 days later, about 91% of the time.</p>
+<p>When I have used a 90 day "easy" interval, I have successful recall from an marked-"easy" card 87% of the time (though most of these were overdue by the time I reviewed them, somewhat depressing the number).</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Cards reviewed again</th>
+<th>Recalled</th>
+<th>95% range</th>
+<th>Median actual gap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60-day</td>
+<td>755</td>
+<td>91.1% (688)</td>
+<td>88.9–93.0%</td>
+<td>63 days</td>
+</tr>
+<tr>
+<td>90-day</td>
+<td>85</td>
+<td>87.1% (74)</td>
+<td>78.3–92.6%</td>
+<td>113 days</td>
+</tr>
+</tbody>
+</table>
+<p>I also have a leach threshold of 2 for my roam-sync deck. If something from my reading doesn't stick, it usually isn't wroth bothering with.</p>
+<h3 id="other-decks">Other decks</h3>
+<p>Networking cards, image occlusion cards, and roam-sync cards that are marked qualitative, require more frequent reviews and have the default anki scheduling settings.</p>
+<hr>
 <h2 id="appendix-learning-chunks-system-placeholder-card-system-mostly-deprecated">Appendix: Learning chunks system/ Placeholder card system [mostly deprecated]</h2>
 <p>In 2022 to 2025 I experimented with a system built out of anki cards that linked to roam pages, for engaging with longer form material on a spaced repetition schedele.</p>
 <p>I have stopped doing this because it was so time intensive, and mostly use other systems instead. But I'm leaving this section, including the dangling sentences, as a historical artifact.<br>
