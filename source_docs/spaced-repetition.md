@@ -274,7 +274,7 @@ I put this mnemonic, or a phonetic spelling of the word in the note field of the
 
 ### Other flashcard formats that I use
 
-* Image occlusion cards - These show an image with part of the image covered, and then revealed after I guess/recall an answer. I use these for learning neuroanatomy primarily, but also for learning the parts of a diagram.
+* **Image occlusion cards** - These show an image with part of the image covered, and then revealed after I guess/recall an answer. I use these for learning neuroanatomy primarily, but also for learning the parts of a diagram.
 
 ## Scheduling
 
